@@ -12,7 +12,7 @@
 
 <p>A freelancer's back office is usually five half-finished spreadsheets and a group chat. Clients live in contacts, projects in a notes app, hours on a sticky note, invoices in an email folder, and tax numbers in a shoebox.</p>
 
-<p>I build digital products solo — Notion templates, Excel trackers, icon packs and small web tools — so I am both the studio and its back office. Over the last weeks I rebuilt that back office twice: once as a Notion workspace, and once as two free calculators that check the arithmetic before I quote a price.</p><h2>The workspace: five databases, not one big table</h2><p>My first attempt was one large "Projects" table with columns for client, rate, hours, billed, paid and tax. It broke down fast:</p>
+<p>I build digital products solo — Notion templates, Excel trackers, icon packs and small web tools — so I am both the studio and its back office. Over the last weeks I rebuilt that back office twice: once as a Notion workspace, and once as two free calculators that check the arithmetic before I quote a price.</p><h3>The workspace: five databases, not one big table</h3><p>My first attempt was one large "Projects" table with columns for client, rate, hours, billed, paid and tax. It broke down fast:</p>
 
 <ul>
 <li>A client with four projects needed their rate typed four times.</li>
@@ -31,7 +31,7 @@
 <li><strong>Meeting notes</strong> — agenda, decisions and next steps, linked to the project they belong to.</li>
 </ul>
 
-<p>Six two-way relations tie them together (projects ↔ clients, tasks ↔ projects, money ↔ projects, money ↔ clients, meetings ↔ projects, and the rollups on the other side). Everything else is a rollup or a formula.</p><h2>Wiring the money: VAT, invoices and D-day</h2><p>Each income row in Revenue &amp; Expenses is linked to a client and a project, and four formulas do the arithmetic:</p>
+<p>Six two-way relations tie them together (projects ↔ clients, tasks ↔ projects, money ↔ projects, money ↔ clients, meetings ↔ projects, and the rollups on the other side). Everything else is a rollup or a formula.</p><h3>Wiring the money: VAT, invoices and D-day</h3><p>Each income row in Revenue &amp; Expenses is linked to a client and a project, and four formulas do the arithmetic:</p>
 
 <pre><code>VAT           = supply amount * 0.1
 invoice total = supply amount + VAT
@@ -49,7 +49,7 @@ margin      = net profit / revenue</code></pre>
 
 <p>All of it uses only Notion's built-in functions — <code>prop()</code>, <code>if()</code>, <code>dateBetween()</code>, <code>round()</code> — so the workspace runs on the free Notion plan: no buttons, no database automations, no paid add-ons. A calendar view shows every invoice due date on the day it lands, and the project board shows what is 50% done with 64 days left and a 94% margin at a glance.</p>
 
-<p>To be clear about the line: <strong>automated</strong> are VAT, invoice total, unpaid balance, due-date countdown, project profit and margin. <strong>Not automated</strong> are the tax filing itself, e-invoice issuance (that is your tax portal's job), bank reconciliation, and anything that needs a paid plan.</p><h2>The math that actually decides your price</h2><p>A Notion dashboard is only as honest as the numbers you feed it. The number most small sellers and freelancers get wrong is the one that matters most: what you keep.</p>
+<p>To be clear about the line: <strong>automated</strong> are VAT, invoice total, unpaid balance, due-date countdown, project profit and margin. <strong>Not automated</strong> are the tax filing itself, e-invoice issuance (that is your tax portal's job), bank reconciliation, and anything that needs a paid plan.</p><h3>The math that actually decides your price</h3><p>A Notion dashboard is only as honest as the numbers you feed it. The number most small sellers and freelancers get wrong is the one that matters most: what you keep.</p>
 
 <p>Take a 30,000 won sale. Consumer prices in Korea include 10% VAT, so supply revenue is 30,000 ÷ 1.1 = <strong>27,273 won</strong>. Smart Store commission of about 2% is charged on the listed price, not the supply price: 600 won. Now subtract the product cost (12,000), seller-paid shipping (3,000), packaging (500) and ad spend per unit (3,000):</p>
 
@@ -60,7 +60,7 @@ margin = 8,173 / 27,273 = 30.0%</code></pre>
 
 <p>Freelance income has its own three numbers. In Korea a freelancer's payment is usually subject to 3.3% withholding (3% income tax + 0.3% local income tax): 3,000,000 won in, 99,000 won withheld, <strong>2,901,000 won</strong> in the bank. Invoice as a VAT-registered business instead and the 10% VAT sits on top of the supply price: 3,000,000 → 300,000 VAT → 3,300,000 invoiced, of which the 300,000 was never yours.</p>
 
-<p>And delivery-restaurant owners have a third version of the same puzzle: a 25,000 won order on a 7.8% commission plan, with a 3% card fee, 3,400 won owner-paid delivery, 9,000 won ingredients and 800 won packaging becomes a <strong>18,290 won</strong> payout, 6,827 won of profit (30.0%), and 147 orders a month to reach a 1,000,000 won profit target.</p><h2>So I put the math in two free calculators</h2><p>I kept doing that arithmetic in my head, badly. So I built two calculators — each one a single HTML file with no build step, no external dependencies, no analytics, working offline and on a phone:</p>
+<p>And delivery-restaurant owners have a third version of the same puzzle: a 25,000 won order on a 7.8% commission plan, with a 3% card fee, 3,400 won owner-paid delivery, 9,000 won ingredients and 800 won packaging becomes a <strong>18,290 won</strong> payout, 6,827 won of profit (30.0%), and 147 orders a month to reach a 1,000,000 won profit target.</p><h3>So I put the math in two free calculators</h3><p>I kept doing that arithmetic in my head, badly. So I built two calculators — each one a single HTML file with no build step, no external dependencies, no analytics, working offline and on a phone:</p>
 
 <ul>
 <li><strong>Seller Margin &amp; Freelancer Take-Home Calculator</strong> — Smart Store / Coupang / own-store fee presets, VAT-included price to supply price, net profit, margin, break-even ROAS, target-margin price, monthly units needed; plus a freelancer tab for 3.3% withholding and VAT invoicing.<br>
@@ -71,7 +71,7 @@ Live: <a href="https://pixelnotestudio.github.io/seller-delivery-calculators/del
 
 <p>The source for both is open on GitHub (MIT): <a href="https://github.com/pixelnotestudio/seller-delivery-calculators">github.com/pixelnotestudio/seller-delivery-calculators</a> — and the landing page is at <a href="https://pixelnotestudio.github.io/seller-delivery-calculators/">pixelnotestudio.github.io/seller-delivery-calculators</a>.</p>
 
-<p>The interface is in Korean because the rates and tax rules are Korean (Smart Store, Coupang, Baemin, Coupang Eats, Yogiyo, 10% VAT, 3.3% withholding). The formulas are not Korea-specific — swap in your local rates and they hold anywhere.</p><h2>Try it — or build your own</h2><p>If you would rather skip the wiring and duplicate a workspace that already works, start here:</p>
+<p>The interface is in Korean because the rates and tax rules are Korean (Smart Store, Coupang, Baemin, Coupang Eats, Yogiyo, 10% VAT, 3.3% withholding). The formulas are not Korea-specific — swap in your local rates and they hold anywhere.</p><h3>Try it — or build your own</h3><p>If you would rather skip the wiring and duplicate a workspace that already works, start here:</p>
 <p><strong>2027 Freelancer &amp; Solopreneur Notion OS — $9.</strong> Five linked databases (clients, projects, tasks, revenue &amp; expenses, meeting notes), six relations, eleven rollups and twelve formulas, ready to duplicate into your own Notion workspace. Get it on <a href="https://pixelnotestudio.gumroad.com/l/notion-freelancer-os">Gumroad</a> or <a href="https://ko-fi.com/s/edc1eb5b24">Ko-fi</a> — the rest of the shop is at <a href="https://ko-fi.com/pixelnotestudio/shop">ko-fi.com/pixelnotestudio/shop</a>.</p>
 <p><strong>Free starter: 2027 Minimal Habit &amp; Weekly OS.</strong> A smaller Notion template for habit tracking and a weekly review — free to duplicate: <a href="https://pixelnotestudio.notion.site/2027-Minimal-Habit-Weekly-OS-43953f1f8fa4815d9dfdc192421a2ff5">2027 Minimal Habit &amp; Weekly OS</a>.</p>
 <p><strong>Free icon pack on GitHub (MIT): 16 minimal UI line icons.</strong> SVG plus PNG in dark and white, from the 72-icon Minimal UI &amp; HUD Icon Pack — <a href="https://github.com/pixelnotestudio/minimal-ui-icons-starter">github.com/pixelnotestudio/minimal-ui-icons-starter</a>. The full 72-icon pack is $4.99 on <a href="https://pixelnotestudio.itch.io/minimal-ui-hud-icon-pack">itch.io</a>, <a href="https://ko-fi.com/s/22220f5e75">Ko-fi</a> and <a href="https://payhip.com/b/Pwm5K">Payhip</a>.</p>
