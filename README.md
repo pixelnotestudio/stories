@@ -9,3 +9,6 @@ Source HTML for articles published by PixelNoteStudio (imported to Medium), plus
 - velog/article-05-freelance-rate-quote-calculator.md - 2027 프리랜서 시급·견적 계산기 (Velog)
 - velog/article-06-creator-fee-calculator.md - 2027 크리에이터 수수료 계산기 (Velog)
 - velog/article-07-january-tax-seller-delivery-guide.md - 2027 1월 부가세 신고 전에 확인할 숫자 (Velog)
+- article-04-tax-deductions-mileage.html - The 19 Deductions a US Sole Proprietor Can Claim in 2027 — and the 72.5¢ / 76¢ Mileage Split (Medium)
+- velog/article-08-tax-expense-settlement-checklist-2027.md - 2027년 1월 부가세 신고·5월 종소세 대비 — 자영업자·프리랜서 경비 정산 체크리스트 18가지 (Velog)
+- postype/post-04-tax-expense-settlement-checklist-2027.md - 2027년 1월 부가세·5월 종소세, 경비 정산 체크리스트 18가지 (Postype)
