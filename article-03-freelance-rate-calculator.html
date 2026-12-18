@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Freelance Rate Math Most Solo Freelancers Get Wrong: Working Backwards From Take-Home</title>
+<meta name="description" content="How to turn the annual take-home you want into a minimum hourly rate, a recommended rate with a scope buffer, and a fixed project quote split into three milestone payments — with a free single-file calculator.">
+</head>
+<body>
+<article>
+<h1>The Freelance Rate Math Most Solo Freelancers Get Wrong: Working Backwards From Take-Home</h1>
+<p><em>“I want to make $60,000” divided by 2,000 hours is not a rate. It is a wish. Here is the arithmetic that actually holds.</em></p>
+
+<p>Ask a freelancer what they charge and you usually get an hourly number that came from somewhere: a friend's rate, a job ad, or a round figure that felt safe. Ask them what they want to take home and how many hours they can actually bill, and the answer gets vague.</p>
+
+<p>The order is backwards. A rate is an output. It comes from three things: the take-home you want, the costs you cannot avoid, and the hours you can honestly bill. I built a single-file calculator that works that direction — and this is the math it runs.</p>
+
+<h3>The default case: $60,000 take-home, 25% tax, $750 a month in fixed costs</h3>
+
+<p>Start with what has to land in your bank account: <strong>$60,000</strong> a year.</p>
+
+<ul>
+<li><strong>Tax.</strong> At a 25% planning rate (income tax, self-employment tax and local tax as one number), the pre-tax income you need is $60,000 ÷ (1 − 0.25) = <strong>$80,000</strong>.</li>
+<li><strong>Fixed costs.</strong> Software and tools $150, health insurance $350, office and other $250 — $750 a month, or <strong>$9,000</strong> a year. Treated as tax-deductible business costs, they sit on top of the pre-tax income target.</li>
+<li><strong>Gross revenue to bill:</strong> $80,000 + $9,000 = <strong>$89,000</strong>.</li>
+<li><strong>Billable hours.</strong> 25 billable hours a week is realistic once you remove email, admin, calls and marketing from a working week. At 4 weeks off: 25 × (52 − 4) = <strong>1,200 hours</strong> a year.</li>
+<li><strong>Minimum hourly rate:</strong> $89,000 ÷ 1,200 = <strong>$74.17</strong>.</li>
+</ul>
+
+<p>That is the floor: the rate at which you hit your target with no cushion at all. Add the thing most freelancers leave out — a 15% project scope buffer for scope creep, revision rounds and unbilled admin — and the recommended rate is $74.17 × 1.15 = <strong>$85.29</strong> per hour.</p>
+
+<p>At that rate the year bills $85.29 × 1,200 = <strong>$102,350</strong>: $60,000 take-home, $20,000 tax, $9,000 fixed costs, and $13,350 of buffer. You can see the same numbers in the calculator's breakdown bar.</p>
+
+<h3>The hour trap: bill 40 hours a week and your rate falls to $53</h3>
+
+<p>The most sensitive input in the whole model is not tax — it is the number of hours you can actually invoice. Hold everything else at the default and change only the billable hours per week:</p>
+
+<ul>
+<li>15 h/week → 720 hours/year → minimum $123.61, recommended <strong>$142.15</strong>, 40-hour quote $5,686</li>
+<li>20 h/week → 960 hours → $92.71 minimum, <strong>$106.61</strong> recommended, $4,265 quote</li>
+<li>25 h/week → 1,200 hours → $74.17 minimum, <strong>$85.29</strong> recommended, $3,412 quote</li>
+<li>30 h/week → 1,440 hours → $61.81 minimum, <strong>$71.08</strong> recommended, $2,843 quote</li>
+<li>35 h/week → 1,680 hours → $52.98 minimum, <strong>$60.92</strong> recommended, $2,437 quote</li>
+<li>40 h/week → 1,920 hours → $46.35 minimum, <strong>$53.31</strong> recommended, $2,132 quote</li>
+</ul>
+
+<p>The same $60,000 take-home costs $142 an hour at 15 billable hours a week and $53 an hour at 40. Neither number is “wrong” — what is wrong is picking a rate without knowing which of them you are actually living.</p>
+
+<p>Time off moves the needle the same way. Take 8 weeks off instead of 4 and bill 20 hours a week: 880 hours a year, and the recommended rate rises to <strong>$116.31</strong>.</p>
+
+<h3>The buffer is cheaper than the argument</h3>
+
+<p>Every freelancer has had the project that ran 15% longer than planned: a revision round nobody scoped, a client who changed the brief, two days of admin no one invoiced. The buffer is the cheapest insurance against that — $11.13 an hour on the default numbers, priced up front instead of negotiated after the fact.</p>
+
+<p>It also changes how you quote. Without the buffer the floor for a 40-hour project is $2,967. With the recommended rate it is $3,412 — a $445 gap that is not a discount you can give away, but the room you have to absorb the unknown. The calculator shows both, side by side, so you never quote below the floor.</p>
+
+<h3>Put the quote on three milestones</h3>
+
+<p>A fixed-price quote is only as good as when it gets paid. On the default numbers, a 40-hour project is <strong>$3,412</strong> at the recommended rate, split 30 / 40 / 30:</p>
+
+<ul>
+<li><strong>Milestone 1 — kickoff deposit (30%): $1,023.60.</strong> Paid before work starts. It books the slot and covers the first week.</li>
+<li><strong>Milestone 2 — mid-project review (40%): $1,364.80.</strong> Paid when the client sees the first working version.</li>
+<li><strong>Milestone 3 — final delivery (30%): $1,023.60.</strong> Paid on handover of the final files.</li>
+</ul>
+
+<p>30 / 40 / 30 is a common default: enough cash up front to start, the largest payment once the client has seen progress, and the rest on delivery. The three milestones add up to the fixed quote — $1,023.60 + $1,364.80 + $1,023.60 = $3,412 — and the split is easy to change in your own contract.</p>
+
+<h3>The calculator</h3>
+
+<p>The free <strong>2027 Freelance Hourly Rate &amp; Project Quote Calculator</strong> is one HTML file: no build step, no dependencies, no analytics, works offline and on a phone. Inputs are target take-home, tax rate, monthly fixed costs (software, health, office), billable hours per week, weeks off, scope buffer and estimated project hours. Outputs are the minimum rate, recommended rate, fixed project quote, the three milestone amounts, an annual breakdown and the full formulas.</p>
+
+<p>Try it here — GitHub Pages: <a href="https://pixelnotestudio.github.io/seller-delivery-calculators/freelance-rate-calculator/">pixelnotestudio.github.io/seller-delivery-calculators/freelance-rate-calculator</a> · itch.io: <a href="https://pixelnotestudio.itch.io/freelance-rate-calculator">pixelnotestudio.itch.io/freelance-rate-calculator</a>. The source is MIT-licensed on GitHub: <a href="https://github.com/pixelnotestudio/seller-delivery-calculators">github.com/pixelnotestudio/seller-delivery-calculators</a>.</p>
+
+<p>Its companion is the <a href="https://pixelnotestudio.github.io/seller-delivery-calculators/creator-fee-calculator/">Creator Fee &amp; Profit Calculator</a> — the same idea for product sales on Gumroad, Etsy, Payhip and Ko-fi.</p>
+
+<h3>Try it — or take the templates with you</h3>
+
+<p><strong>2027 Freelancer &amp; Solopreneur OS — $9.</strong> Five linked Notion databases (clients, projects, tasks, revenue &amp; expenses, meeting notes); set your rate once and the project totals, invoices and unpaid balances roll up. <a href="https://pixelnotestudio.gumroad.com/l/notion-freelancer-os">Gumroad — $9</a> · <a href="https://ko-fi.com/s/edc1eb5b24">Ko-fi</a> · <a href="https://payhip.com/PixelNoteStudio">Payhip store</a>.</p>
+
+<p><strong>2027 Invoice &amp; Quote Pack — $7.</strong> Freelancer invoice, quote and payment tracker (Excel + printable PDF): quote it, invoice it and see what is still unpaid. <a href="https://pixelnotestudio.gumroad.com/l/2027invoice">Gumroad — $7</a>.</p>
+
+<p><strong>E-commerce Profit &amp; Inventory Tracker — $9.</strong> The fee stack for eight marketplaces, margin and break-even ROAS for 20 products, a daily ledger and a 12-month P&amp;L. <a href="https://pixelnotestudio.gumroad.com/l/2027margin">Gumroad — $9</a>.</p>
+
+<p>More free calculators on the landing page: <a href="https://pixelnotestudio.github.io/seller-delivery-calculators/">pixelnotestudio.github.io/seller-delivery-calculators</a>.</p>
+
+<p>If you build your own version with a different tax rate or a retainer model, leave a comment — I read them all. This is a planning estimate, not tax advice.</p>
+</article>
+</body>
+</html>
