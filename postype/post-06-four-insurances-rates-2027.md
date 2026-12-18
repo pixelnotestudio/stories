@@ -55,7 +55,7 @@
 
 실수령액 확인 후 이어서 쓸 실무 양식
 
-급여명세서 4대보험 연차 자동계산 엑셀 + 가이드 PDF 8장 (스마트스토어 5호, 11,000원): https://smartstore.naver.com/pixelnotestudio/products/13954007671
+급여명세서 4대보험 연차 자동계산 엑셀 + 가이드 PDF 8장 (스마트스토어 5호, 11,000원): https://smartstore.naver.com/pixelnotestudio/products/13953980003
 2027 가계부 엑셀 자동계산 + 인쇄용 가계부 PDF 17p 세트 (스마트스토어 1호, 12,000원): https://smartstore.naver.com/pixelnotestudio/products/13953932119
 2027 프리랜서·1인기업 올인원 노션 OS 5-DB (스마트스토어 8호, 12,000원): https://smartstore.naver.com/pixelnotestudio/products/13957921197
 맞춤형 엑셀 자동화·노션 업무시스템 1:1 제작 (크몽 9호, 30,000원~): https://kmong.com/gig/943437

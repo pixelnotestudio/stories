@@ -48,7 +48,7 @@
 
 무료 계산기 6호 ( GitHub Pages ): https://pixelnotestudio.github.io/seller-delivery-calculators/salary-calculator/
 
-스마트스토어 5호: https://smartstore.naver.com/pixelnotestudio/products/13954007671
+스마트스토어 5호: https://smartstore.naver.com/pixelnotestudio/products/13953980003
 
 스마트스토어 1호: https://smartstore.naver.com/pixelnotestudio/products/13953932119
 
