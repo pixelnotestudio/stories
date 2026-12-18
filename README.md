@@ -1,7 +1,11 @@
 # PixelNoteStudio stories
 
-Source HTML for articles published by PixelNoteStudio (imported to Medium).
+Source HTML for articles published by PixelNoteStudio (imported to Medium), plus the Velog article markdown.
 
-- index.html - I Run a One-Person Studio on 5 Notion Databases and 2 Free Calculators
-- article-02-creator-fee-calculator.html - What You Actually Keep on a $19 Digital Sale: Gumroad, Etsy, Payhip and Ko-fi
-- article-03-freelance-rate-calculator.html - The Freelance Rate Math Most Solo Freelancers Get Wrong: Working Backwards From Take-Home
+- index.html - I Run a One-Person Studio on 5 Notion Databases and 2 Free Calculators (Medium)
+- article-02-creator-fee-calculator.html - What You Actually Keep on a $19 Digital Sale: Gumroad, Etsy, Payhip and Ko-fi (Medium)
+- article-03-freelance-rate-calculator.html - The Freelance Rate Math Most Solo Freelancers Get Wrong: Working Backwards From Take-Home (Medium)
+- velog/article-04-free-calculators-roundup-2027.md - 2027 프리랜서·자영업자 필수 무료 계산기 4종 모음 (Velog)
+- velog/article-05-freelance-rate-quote-calculator.md - 2027 프리랜서 시급·견적 계산기 (Velog)
+- velog/article-06-creator-fee-calculator.md - 2027 크리에이터 수수료 계산기 (Velog)
+- velog/article-07-january-tax-seller-delivery-guide.md - 2027 1월 부가세 신고 전에 확인할 숫자 (Velog)
