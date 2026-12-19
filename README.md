@@ -13,3 +13,6 @@ Source HTML for articles published by PixelNoteStudio (imported to Medium), plus
 - article-04-tax-variant5.html - same article, compact-block variant used for the Medium import (canonical URL of the published story)
 - velog/article-08-tax-expense-settlement-checklist-2027.md - 2027년 1월 부가세 신고·5월 종소세 대비 — 자영업자·프리랜서 경비 정산 체크리스트 18가지 (Velog)
 - postype/post-04-tax-expense-settlement-checklist-2027.md - 2027년 1월 부가세·5월 종소세, 경비 정산 체크리스트 18가지 (Postype)
+- article-05-cafe-delivery-payout.html - The 25,000-Won Delivery Order: The Payout Math Behind Every Café Sale (Medium)
+- velog/article-18-cafe-delivery-payout-cogs-inventory.md - 카페·음식점 배달 정산 후 남는 돈 계산법 — 25,000원 주문이 18,290원이 되는 이유 (Velog)
+- postype/post-10-cafe-food-cost-safety-stock.md - 카페·음식점 식자재 원가율 25~30% 맞추는 법과 안전재고 체크리스트 (Postype)

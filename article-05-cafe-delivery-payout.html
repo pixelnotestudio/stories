@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The 25,000-Won Delivery Order: The Payout Math Behind Every Café Sale</title>
+<meta name="description" content="Commission, payment fee, delivery fee, VAT — the order is 25,000 won and the bank receives 18,290. Here is the arithmetic, the payout rate to watch, and the break-even order amount.">
+</head>
+<body>
+<article>
+<h1>The 25,000-Won Delivery Order: The Payout Math Behind Every Café Sale</h1>
+<p><em>Commission, payment fee, delivery fee, VAT — the customer pays 25,000 won and the bank receives 18,290. Here is the arithmetic, the payout rate to watch, and the break-even order amount.</em></p>
+
+<p>A café owner looks at the delivery app dashboard and sees 25,000 won. Then the settlement statement arrives and the deposit is 18,290 won. Nothing is wrong — four separate deductions landed in between, and none of them appear on the order screen.</p>
+
+<p>This is the payout math every café, bakery and small restaurant lives with once delivery passes 30% of sales. I built it into one Excel sheet (a rate table, a one-order calculator and a monthly settlement grid), and this post is the arithmetic behind it, worked through with a real order.</p>
+
+<h3>The order amount is not your revenue</h3>
+
+<p>For delivery, what stays with you is the <strong>payout</strong> — what actually reaches your bank — not the order amount. Four inputs decide it, and every platform contract changes them:</p>
+
+<table>
+<tr><th>Input</th><th>Formula</th><th>Example · how to check</th></tr>
+<tr><td>Commission %</td><td>Order amount × rate</td><td>Baemin 7.8% / Coupang Eats 7.8% / Yogiyo 9.7% — Dec 2026 public rate examples; depends on tier and contract</td></tr>
+<tr><td>Payment fee %</td><td>Order amount × rate</td><td>Card processing. Small merchants 1.4% – general/new 3.0% — check your statement</td></tr>
+<tr><td>Delivery fee / order</td><td>Your share per order</td><td>Baemin &amp; Coupang Eats 3,400 / Yogiyo 2,900 (example) — varies by distance, area, plan</td></tr>
+<tr><td>Ad cost / order</td><td>Ad or promotion share per order</td><td>Ad clicks and coupon share — or monthly ad cost ÷ orders</td></tr>
+</table>
+
+<p>If you are VAT-registered, the 10% tax on those fees and the delivery fee is withheld from the payout and later reclaimed as input tax. If you are on a simplified or exempt scheme, that line is switched off in the sheet.</p>
+
+<h3>One order, line by line</h3>
+
+<p>Baemin, order amount 25,000 won (tax included), ingredient and packaging cost 9,800 won:</p>
+
+<table>
+<tr><th>Item</th><th>Amount (won)</th><th>Calculation</th></tr>
+<tr><td>Net sale (ex tax)</td><td>22,727</td><td>25,000 ÷ 1.1</td></tr>
+<tr><td>Commission 7.8%</td><td>1,950</td><td>25,000 × 0.078</td></tr>
+<tr><td>Payment fee 3.0%</td><td>750</td><td>25,000 × 0.03</td></tr>
+<tr><td>Delivery fee (yours)</td><td>3,400</td><td>per-order delivery fee in the rate table</td></tr>
+<tr><td>Ad cost</td><td>0</td><td>per-order ad cost</td></tr>
+<tr><td>Tax on fees &amp; delivery</td><td>610</td><td>(1,950 + 750 + 3,400) × 10%</td></tr>
+<tr><td><strong>Payout to your bank</strong></td><td><strong>18,290</strong></td><td>25,000 − 1,950 − 750 − 3,400 − 610</td></tr>
+<tr><td>Profit per order</td><td>6,827</td><td>22,727 − 1,950 − 750 − 3,400 − 9,800</td></tr>
+<tr><td>Payout rate</td><td>73%</td><td>18,290 ÷ 25,000</td></tr>
+<tr><td>Break-even order amount</td><td>16,478</td><td>(3,400 + 9,800) ÷ (1/1.1 − 0.078 − 0.03)</td></tr>
+</table>
+
+<p>Read the last two rows first. <strong>73%</strong> is the payout rate — for every 100 won of delivery sales, 73 won arrives. And <strong>16,478 won</strong> is the break-even order amount: below it, the delivery fee and food cost are not covered at all. A 14,000-won late-night order is a loss even though the dashboard counts it as a sale.</p>
+
+<h3>Payout rate: the one number to watch every month</h3>
+
+<p>Payout rate = payout ÷ order amount. It moves for three reasons: your commission tier changed, the delivery fee plan changed, or the mix of orders changed (cheap orders pay the same 3,400-won delivery fee, so the rate falls). Any of those is worth knowing the week it happens, not at the end of the quarter.</p>
+
+<p>When delivery passes <strong>30–40% of sales</strong>, fees and delivery costs can eat into profit quickly. Look at the payout rate on the delivery sheet and the food cost % on the menu sheet together — a 73% payout rate and a 32% food cost means about a fifth of the order amount is left for rent and staff before anything else.</p>
+
+<h3>What to check on the settlement statement</h3>
+
+<ul>
+<li>When your fee tier changes (top 35% / new, 35–80%, bottom 20% …) the commission % changes. Edit the rate table, section 1 — the one-order calculator and the monthly grid recalculate.</li>
+<li>Delivery fees and ad costs scale with orders: type the order count in section 3 and delivery fee, ad cost and payout are calculated.</li>
+<li>VAT-registered? The 10% tax on fees and delivery is withheld from the payout and reclaimed as input tax. Simplified or exempt: switch the setting off.</li>
+<li>Pickup orders may have a different rate or no delivery fee — exclude them from order counts or note them separately.</li>
+<li>The app names are examples: rename the three platform columns to your local apps (DoorDash, Uber Eats, Deliveroo…) and set your own rates. The maths is the same.</li>
+</ul>
+
+<h3>Monthly settlement without the spreadsheet headache</h3>
+
+<p>At month-end you copy one thing from each settlement statement: the order count. The grid holds 36 rows (12 months × 3 platforms) and computes commission, payment fee, delivery fee, ad cost, VAT and payout per platform, then rolls the total into the P&amp;L as "Delivery fees &amp; delivery."</p>
+
+<p>Compare the calculated payout against the actual deposit. A gap usually means a rate change, pickup orders counted as delivery, or a promo the statement treated differently — all three are easier to spot with a number you expected in advance.</p>
+
+<h3>Where delivery sits in the full P&amp;L</h3>
+
+<p>Delivery is one of five numbers. In a fictional café's January: dine-in and pickup sales 10,331,000, delivery sales 5,205,000, total sales 15,536,000; food cost 3,461,738; delivery fees and delivery 1,424,193; fixed costs 7,140,000; net profit 3,510,069 — a net margin of 22.6%.</p>
+
+<p>Break-even follows from the same numbers: fixed costs ÷ (1 − food cost % − delivery fee % − variable %) — 7,140,000 ÷ (1 − 0.31) ≈ <strong>10.35M won a month</strong> with 23% food cost and 8% delivery fees. If fixed costs pass 40% of sales, a small drop in orders turns into a loss.</p>
+
+<h3>The workbook and the guide</h3>
+
+<p>The <strong>2027 Cafe, Restaurant &amp; Small Shop Daily Sales, COGS &amp; Inventory Tracker</strong> is the workbook these numbers come from — <strong>$9</strong>. An Excel workbook (.xlsx, 12 sheets, USD): Dashboard, Daily Sales (365 days), Delivery Payouts (rate table, one-order calculator, 36-row monthly grid), Menu COGS (30 menus), Recipes (200 lines), Inventory (40 ingredients with safety-stock alerts), Stock Log, P&amp;L (12 months), Annual Summary, Settings, Start Here and Example — plus a 12-page PDF guide in A4 and US Letter. Standard formulas only, no macros; works in Excel 2016+, Google Sheets and LibreOffice Calc.</p>
+
+<p>Get it here: <a href="https://pixelnotestudio.gumroad.com/l/2027shop">Gumroad — $9</a> · <a href="https://ko-fi.com/s/a8c1272bad">Ko-fi — $9</a> · <a href="https://payhip.com/b/ysvnF">Payhip — $9</a></p>
+
+<h3>One free calculator for the online side</h3>
+
+<p>If you also sell bean bags, gift cards or e-books online — Gumroad, Etsy, Payhip or Ko-fi — the <strong>2027 Creator Fee &amp; Profit Calculator</strong> shows what actually lands after the platform fee stack and the price that nets your target profit: <a href="https://pixelnotestudio.github.io/seller-delivery-calculators/creator-fee-calculator/">GitHub Pages</a> · <a href="https://pixelnotestudio.itch.io/creator-fee-profit-calculator">itch.io</a>. More free calculators on the <a href="https://pixelnotestudio.github.io/seller-delivery-calculators/">landing page</a>.</p>
+
+<p>Delivery-app rates are examples from public Korean rate cards (December 2026) — your contract and settlement statement always come first. This is a management P&amp;L, not a tax return; keep invoices, card slips and tax documents separately for filings.</p>
+</article>
+</body>
+</html>
