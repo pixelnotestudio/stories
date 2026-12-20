@@ -81,6 +81,9 @@
 
 해지·요금제 변경은 한 번 정리해 두면 다음 해 다시 나타나지 않게 기록을 남기는 것이 좋습니다.
 
+이 글의 5단계를 그대로 옮긴 **2027 구독 해지·월간 예산 트래커(영문판 $1.99)**도 방금 나왔습니다. 구독 60행·해지 우선순위·누수 계산·12개월 예산·저축 목표를 담은 엑셀 8시트 + 가이드 PDF 8쪽입니다.
+
+- **2027 구독 해지·월간 예산 트래커 ($1.99)**: https://pixelnotestudio.gumroad.com/l/2027sub — Payhip https://payhip.com/b/dMr1x · Ko-fi https://ko-fi.com/s/addbb57e77 (국문판은 크몽 13호 승인 심사 중)
 - **스마트스토어 1호 — 2027 가계부 엑셀 자동계산 + 인쇄용 가계부 PDF 17p 세트 (12,000원)**: https://smartstore.naver.com/pixelnotestudio/products/13953932119 — 고정지출·정기결제를 월별로 기록하고 자동 합계로 확인할 수 있습니다.
 - **Gumroad `2027 Budget Tracker` ($7)**: https://pixelnotestudio.gumroad.com/l/2027budget
 - **Payhip 스토어**: https://payhip.com/PixelNoteStudio
