@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>post-14 paste</title>
+</head>
+<body>
+<p>A $3,230 monthly essentials bill, a $27,800 net worth, a 26.0% savings rate and $465.50 a month cut from 20 fixed costs — the exact 2027 spreadsheet math, worked out.</p>
+<p>Year-end bonuses land in December, and the first thing most of us do is look at the balance. The number worth checking first is not the balance — it is how many months that balance covers. A sample household with a $5,000 monthly income, $3,230 in monthly essentials and $4,500 in an emergency fund is covered for 1.4 months. Six months of essentials is $19,380. The shortfall is $14,880, and at $600 a month it takes 25 months to close.</p>
+<p>This post walks through a 9-sheet Excel workbook — 2027 Savings, Emergency Fund &amp; Net Worth Tracker — using its default sample. Every number below comes from the same formulas you can open in the workbook: emergency fund coverage, savings goals, a 6-month savings log, net worth, portfolio drift, deposit maturities, and a fixed-cost cut simulator. Figures are illustrative examples, not advice.</p>
+<p>- The workbook ($1.99): https://pixelnotestudio.gumroad.com/l/2027wealth</p>
+<p>- Free browser calculators (9, no sign-up): https://pixelnotestudio.github.io/seller-delivery-calculators/</p>
+<p>The 30-second summary — six numbers from the sample</p>
+<p>- Monthly essentials — Value: $3,230 · How it is calculated: Sum of 10 essential-expense rows</p>
+<p>- Emergency fund balance — Value: $4,500 · How it is calculated: 1.4 months of coverage</p>
+<p>- 6-month target — Value: $19,380 · How it is calculated: $3,230 × 6</p>
+<p>- Shortfall — Value: $14,880 · How it is calculated: $19,380 − $4,500</p>
+<p>- At $600 saved per month — Value: 25 months · How it is calculated: $14,880 ÷ $600</p>
+<p>- Net worth — Value: $27,800 · How it is calculated: Assets $37,000 − debt $9,200 (debt ratio 24.9%)</p>
+<p>1. Count the emergency fund in months, not dollars</p>
+<p>Two formulas do the work:</p>
+<p>- Emergency fund months = emergency fund balance ÷ monthly essential expenses</p>
+<p>- Target fund = monthly essential expenses × target months</p>
+<p>The sample's essentials are ten rows.</p>
+<p>- Housing (rent + maintenance) — Monthly amount: $1,400</p>
+<p>- Utilities (electric, gas, water) — Monthly amount: $220</p>
+<p>- Groceries — Monthly amount: $600</p>
+<p>- Transport — Monthly amount: $250</p>
+<p>- Insurance — Monthly amount: $320</p>
+<p>- Phone + internet — Monthly amount: $150</p>
+<p>- Childcare / education — Monthly amount: $0</p>
+<p>- Medical — Monthly amount: $80</p>
+<p>- Minimum debt payments — Monthly amount: $90</p>
+<p>- Other essentials — Monthly amount: $120</p>
+<p>- Total — Monthly amount: $3,230</p>
+<p>Restaurants, travel, gifts and hobbies are not essentials. Only the money that has to leave the account to keep the household running belongs here.</p>
+<p>On the same $3,230 base, the tiers look like this.</p>
+<p>- Starter — 3 months — Target: $9,690 · Shortfall from $4,500 today: $5,190</p>
+<p>- Standard — 6 months — Target: $19,380 · Shortfall from $4,500 today: $14,880</p>
+<p>- Comfortable — 9 months — Target: $29,070 · Shortfall from $4,500 today: $24,570</p>
+<p>- Full year — 12 months — Target: $38,760 · Shortfall from $4,500 today: $34,260</p>
+<p>At 1.4 months the verdict reads "under 3 months — fill this first." The usual default is 6 months: 3 months if income is stable and there are no dependants, 9–12 months for variable income, a single earner, or health costs.</p>
+<p>Where to keep the emergency fund — five rules:</p>
+<p>1. A separate account — a high-yield savings or parking account you can withdraw from within a day. Not the checking account, not investment money.</p>
+<p>2. Before investing — minimum debt payments → one month of essentials → then investing. The fund is what stops a hard month from becoming new debt.</p>
+<p>3. Six months as the default — 3 months if income is stable and no dependants; 9–12 months for variable income, one income, or health costs.</p>
+<p>4. Refill after you use it — spending the fund is not failure; it worked as planned. Put the refill amount back into the monthly plan.</p>
+<p>5. Review once a month — update the balance in the monthly savings sheet. When essentials rise, the target rises with them.</p>
+<p>2. Turn goals into amount + date + monthly contribution</p>
+<p>An emergency fund is measured in months; other goals are measured in "how much by when." The sample has five goals.</p>
+<p>- Emergency fund — Target: $12,000 · Target date: 2027-06-30 · Saved: $6,500 · Monthly: $950 · Remaining: $5,500 · Months left: 6 · Needed per month: $916.67 · Status: On track</p>
+<p>- Japan trip — Target: $4,000 · Target date: 2027-04-30 · Saved: $1,500 · Monthly: $650 · Remaining: $2,500 · Months left: 4 · Needed per month: $625.00 · Status: On track</p>
+<p>- Home down payment — Target: $60,000 · Target date: 2029-12-31 · Saved: $12,000 · Monthly: $1,400 · Remaining: $48,000 · Months left: 36 · Needed per month: $1,333.33 · Status: On track</p>
+<p>- Car replacement — Target: $15,000 · Target date: 2028-06-30 · Saved: $2,500 · Monthly: $300 · Remaining: $12,500 · Months left: 18 · Needed per month: $694.44 · Status: Behind</p>
+<p>- Retirement booster — Target: $50,000 · Target date: 2030-12-31 · Saved: $8,000 · Monthly: $900 · Remaining: $42,000 · Months left: 48 · Needed per month: $875.00 · Status: On track</p>
+<p>- Total — Target: $141,000 · Saved: $30,500 · Monthly: $4,200</p>
+<p>The math: progress = saved ÷ target. Remaining = target − saved. Needed per month = remaining ÷ months left. Monthly contribution at or above that number is "On track"; below it is "Behind." A past date reads "Past due" and a fully saved goal reads "Done."</p>
+<p>In the sample only the car replacement is behind. To save $12,500 in 18 months you need $694.44 a month; the plan puts in $300. There are three ways out: push the date later, raise the monthly amount to $694.44, or lower the target to about $7,900 ($300 × 18 months + $2,500 already saved). The tracker recalculates the status as soon as you change a number.</p>
+<p>3. The monthly savings log — a 26.0% savings rate, $1,325 average</p>
+<p>Six months entered in the Monthly_Savings sheet:</p>
+<p>- 2026-01 — Income: $5,000 · Essentials: $2,800 · Discretionary: $900 · Saved: $1,300 · Savings rate: 26.0% · Monthly goal: $1,000 · Met?: Met</p>
+<p>- 2026-02 — Income: $5,000 · Essentials: $2,750 · Discretionary: $1,050 · Saved: $1,200 · Savings rate: 24.0% · Monthly goal: $1,000 · Met?: Met</p>
+<p>- 2026-03 — Income: $5,200 · Essentials: $2,900 · Discretionary: $800 · Saved: $1,500 · Savings rate: 28.8% · Monthly goal: $1,200 · Met?: Met</p>
+<p>- 2026-04 — Income: $5,000 · Essentials: $3,000 · Discretionary: $1,100 · Saved: $900 · Savings rate: 18.0% · Monthly goal: $1,000 · Met?: $100 short</p>
+<p>- 2026-05 — Income: $5,000 · Essentials: $2,800 · Discretionary: $700 · Saved: $1,500 · Savings rate: 30.0% · Monthly goal: $1,000 · Met?: Met</p>
+<p>- 2026-06 — Income: $5,400 · Essentials: $2,900 · Discretionary: $950 · Saved: $1,550 · Savings rate: 28.7% · Monthly goal: $1,100 · Met?: Met</p>
+<p>- Total — Income: $30,600 · Saved: $7,950 · Savings rate: 26.0% · Met?: 5 of 6 met</p>
+<p>- Savings rate = saved ÷ income. Six-month total: $7,950 ÷ $30,600 = 25.98% → 26.0%.</p>
+<p>- Average monthly saved = $7,950 ÷ 6 = $1,325.</p>
+<p>- 2026-04 saved $900 (18.0%), $100 short of the $1,000 goal.</p>
+<p>Emergency-fund deposits were $200–$300 a month:</p>
+<p>- 2026-01 — EF deposit: $300 · EF balance: $4,800 · Coverage (vs that month's essentials): 1.71 months</p>
+<p>- 2026-02 — EF deposit: $300 · EF balance: $5,100 · Coverage (vs that month's essentials): 1.85 months</p>
+<p>- 2026-03 — EF deposit: $300 · EF balance: $5,400 · Coverage (vs that month's essentials): 1.86 months</p>
+<p>- 2026-04 — EF deposit: $200 · EF balance: $5,600 · Coverage (vs that month's essentials): 1.87 months</p>
+<p>- 2026-05 — EF deposit: $300 · EF balance: $5,900 · Coverage (vs that month's essentials): 2.11 months</p>
+<p>- 2026-06 — EF deposit: $300 · EF balance: $6,200 · Coverage (vs that month's essentials): 2.14 months</p>
+<p>The fund started at $4,500 (1.4 months) and ended at $6,200 (2.1 months). The Emergency_Fund calculator's 25-month path assumed the starting $4,500 against the $3,230 essentials target; as the log accumulates, the remaining time shrinks on its own.</p>
+<p>4. Net worth — $37,000 in assets minus $9,200 in debt = $27,800</p>
+<p>- Asset — Account / item: Everyday checking · Balance: $2,500 · Share / rate: 6.8%</p>
+<p>- Asset — Account / item: Emergency fund savings · Balance: $4,500 · Share / rate: 12.2%</p>
+<p>- Asset — Account / item: Brokerage account · Balance: $12,000 · Share / rate: 32.4%</p>
+<p>- Asset — Account / item: Retirement account · Balance: $18,000 · Share / rate: 48.6%</p>
+<p>- Total assets — Balance: $37,000 · Share / rate: 100%</p>
+<p>- Debt — Account / item: Credit card · Balance: $1,200 · Share / rate: 19.9% · $100/mo</p>
+<p>- Debt — Account / item: Auto loan · Balance: $8,000 · Share / rate: 5.9% · $320/mo</p>
+<p>- Total debt — Balance: $9,200</p>
+<p>- Net worth = assets − debt = $37,000 − $9,200 = $27,800.</p>
+<p>- Debt-to-asset ratio = total debt ÷ total assets = $9,200 ÷ $37,000 = 24.9%. Under 30% is comfortable for most households.</p>
+<p>Six months of the 12-month history:</p>
+<p>- 2026-01 — Total assets: $32,000 · Total debt: $12,000 · Net worth: $20,000</p>
+<p>- 2026-02 — Total assets: $33,000 · Total debt: $11,500 · Net worth: $21,500 · Month-over-month: +$1,500</p>
+<p>- 2026-03 — Total assets: $33,500 · Total debt: $11,000 · Net worth: $22,500 · Month-over-month: +$1,000</p>
+<p>- 2026-04 — Total assets: $34,500 · Total debt: $10,500 · Net worth: $24,000 · Month-over-month: +$1,500</p>
+<p>- 2026-05 — Total assets: $35,500 · Total debt: $10,000 · Net worth: $25,500 · Month-over-month: +$1,500</p>
+<p>- 2026-06 — Total assets: $36,000 · Total debt: $9,600 · Net worth: $26,400 · Month-over-month: +$900</p>
+<p>- Current (auto) — Total assets: $37,000 · Total debt: $9,200 · Net worth: $27,800 · Month-over-month: +$1,400</p>
+<p>You only type total assets and total debt once a month; net worth, month-over-month change and debt-to-asset are calculated. The bottom "Current (auto)" row always shows today's date with the account totals. With the credit card at 19.9%, the order is: fill three months of emergency fund, then clear the card.</p>
+<p>5. Portfolio — a $1,600 gain (10.7%), and drift as a number</p>
+<p>- US index fund — Value: $6,500 · Cost basis: $5,000 · Gain / loss: +$1,500 · Return: +30.0% · Actual weight: 39.2%</p>
+<p>- International ETF — Value: $3,200 · Cost basis: $3,000 · Gain / loss: +$200 · Return: +6.7% · Actual weight: 19.3%</p>
+<p>- Bond fund — Value: $2,400 · Cost basis: $2,500 · Gain / loss: −$100 · Return: −4.0% · Actual weight: 14.5%</p>
+<p>- High-yield savings — Value: $4,500 · Cost basis: $4,500 · Gain / loss: $0 · Return: 0.0% · Actual weight: 27.1%</p>
+<p>- Total — Value: $16,600 · Cost basis: $15,000 · Gain / loss: +$1,600 · Return: +10.7% · Actual weight: 100%</p>
+<p>Drift = actual weight − target weight. Rebalance amount = (target − actual) × total value.</p>
+<p>- US index fund: target 35% → actual 39.2% → drift +4.2pp → rebalance −$690.00 (trim)</p>
+<p>- The sheet also keeps eight asset-class target weights to compare against actual class weights.</p>
+<p>Deposits calculate maturity date and maturity value from rate, start date and term.</p>
+<p>- Emergency savings — Principal: $4,500 · Rate: 4.2% · Start: 2026-09-01 · Term: 12 mo · Maturity value (interest): $4,689.00 (+$189.00)</p>
+<p>- 12-month CD — Principal: $5,000 · Rate: 4.5% · Start: 2026-06-01 · Term: 12 mo · Maturity value (interest): $5,225.00 (+$225.00)</p>
+<p>- Recurring savings — Principal: $1,200 · Rate: 3.8% · Start: 2026-01-01 · Term: 12 mo · Maturity value (interest): $1,245.60 (+$45.60)</p>
+<p>- Total — Principal: $10,700 · Rate: weighted 4.3% · Maturity value (interest): $11,159.60 (+$459.60)</p>
+<p>The formula is principal × (1 + rate × term ÷ 12) — simple interest paid at maturity. Check your bank's compounding and tax treatment.</p>
+<p>6. The fixed-cost cut simulator — $1,014 a month, $465.50 cut (45.9%)</p>
+<p>The Fixed_Cost_Sim sheet comes with 20 example rows. Add usage (1–10), an action (Keep / Reduce / Cancel) and a cut %, and it returns monthly and annual savings. The main cuts in the sample:</p>
+<p>- Meal kit delivery — Monthly: $120 · Usage: 3 · Action: Cancel · Cut: 100% · Monthly saving: $120.00</p>
+<p>- Storage unit — Monthly: $80 · Usage: 1 · Action: Cancel · Cut: 100% · Monthly saving: $80.00</p>
+<p>- Gym membership — Monthly: $50 · Usage: 2 · Action: Cancel · Cut: 100% · Monthly saving: $50.00</p>
+<p>- Cable / TV package — Monthly: $45 · Usage: 3 · Action: Cancel · Cut: 100% · Monthly saving: $45.00</p>
+<p>- Alcohol &amp; snacks — Monthly: $70 · Usage: 3 · Action: Reduce · Cut: 50% · Monthly saving: $35.00</p>
+<p>- Coffee shop habit — Monthly: $60 · Usage: 5 · Action: Reduce · Cut: 50% · Monthly saving: $30.00</p>
+<p>- Online courses — Monthly: $25 · Usage: 2 · Action: Cancel · Cut: 100% · Monthly saving: $25.00</p>
+<p>- Food delivery fees — Monthly: $40 · Usage: 4 · Action: Reduce · Cut: 50% · Monthly saving: $20.00</p>
+<p>- Streaming services — Monthly: $35 · Usage: 6 · Action: Reduce · Cut: 50% · Monthly saving: $17.50</p>
+<p>- Magazine / news — Monthly: $15 · Usage: 1 · Action: Cancel · Cut: 100% · Monthly saving: $15.00</p>
+<p>- Game pass — Monthly: $15 · Usage: 4 · Action: Cancel · Cut: 100% · Monthly saving: $15.00</p>
+<p>- Software subscriptions — Monthly: $30 · Usage: 7 · Action: Reduce · Cut: 30% · Monthly saving: $9.00</p>
+<p>- Bank fees — Monthly: $8 · Usage: 10 · Action: Reduce · Cut: 50% · Monthly saving: $4.00</p>
+<p>- Monthly fixed costs $1,014 → $548.50 after the cuts</p>
+<p>- Monthly saving $465.50 (45.9%) · annual $5,586</p>
+<p>- Invested at 5% for 10 years: about $72,283.90</p>
+<p>- Annual savings converted to emergency-fund months: $5,586 ÷ $3,230 = 1.73 months</p>
+<p>The priority score is monthly cost × (11 − usage) ÷ 10. The storage unit (80 × 1.0 = 80) and the meal kit (120 × 0.8 = 96) rise to the top, along with alcohol &amp; snacks (70 × 0.8 = 56). It ranks "expensive and barely used" ahead of "expensive."</p>
+<p>7. Eight steps to set up, and a 40-point money checklist</p>
+<p>The workbook is filled in this order:</p>
+<p>1. Emergency_Fund — 10 essential rows, target months, current balance, monthly amount</p>
+<p>2. Net_Worth — up to 20 assets, 10 liabilities, 12-month history</p>
+<p>3. Portfolio — up to 12 holdings, target weights, 10 deposits</p>
+<p>4. Savings_Goals — 3–5 goals with amount, date and monthly contribution</p>
+<p>5. Monthly_Savings — one row a month: income, essential and discretionary spending, deposit</p>
+<p>6. Fixed_Cost_Sim — 20 fixed costs with usage, action and cut %</p>
+<p>7. Money_Checklist — 40 checks across six areas</p>
+<p>8. Dashboard — net worth, EF months, savings rate, goals on track, projected net worth in 12 months, annual fixed-cost savings, checklist %</p>
+<p>The checklist has six areas and 40 items: monthly routine, emergency fund, debt, savings &amp; goals, investing, and annual review. Examples: "set the automatic transfer the day after payday," "rebalance when an asset class is more than 5pp off target," "keep money for goals under three years in cash or deposits," "raise contributions whenever income rises."</p>
+<p>Projected net worth in 12 months = current net worth $27,800 + average monthly savings $1,325 × 12 = $43,700. It is a projection at today's pace, not a target. If the number looks low, change the savings amount or the fixed-cost cuts and watch it move.</p>
+<p>8. Check the numbers with the free browser calculators first</p>
+<p>All nine calculators are free, need no sign-up, email or install, run entirely in the browser, and their source is MIT-licensed on GitHub. Five of them are Korean-language; four are English.</p>
+<p>- All 9 calculators: https://pixelnotestudio.github.io/seller-delivery-calculators/</p>
+<p>- Creator Fee &amp; Profit: https://pixelnotestudio.github.io/seller-delivery-calculators/creator-fee-calculator/</p>
+<p>- Freelance Rate &amp; Quote: https://pixelnotestudio.github.io/seller-delivery-calculators/freelance-rate-calculator/</p>
+<p>- Seller Margin &amp; Freelancer Take-Home: https://pixelnotestudio.github.io/seller-delivery-calculators/seller-margin-calculator/</p>
+<p>- Delivery App Fee &amp; Owner Take-Home: https://pixelnotestudio.github.io/seller-delivery-calculators/delivery-fee-calculator/</p>
+<p>- VAT &amp; Freelancer Income Tax: https://pixelnotestudio.github.io/seller-delivery-calculators/tax-calculator/</p>
+<p>- 2027 Salary Take-Home: https://pixelnotestudio.github.io/seller-delivery-calculators/salary-calculator/</p>
+<p>- 2026 Year-End Tax Refund: https://pixelnotestudio.github.io/seller-delivery-calculators/yearend-tax-calculator/</p>
+<p>- Fixed-Cost &amp; Break-Even (BEP): https://pixelnotestudio.github.io/seller-delivery-calculators/bep-calculator/</p>
+<p>- Jeonse vs Rent vs Buy &amp; Rent Tax Credit: https://pixelnotestudio.github.io/seller-delivery-calculators/housing-calculator/</p>
+<p>- itch.io mirror: https://pixelnotestudio.itch.io</p>
+<p>Default runs: creator fee $19 → Gumroad $15.75 · Etsy $16.74 · Payhip $17.20 · Ko-fi $18.15; freelance rate minimum $74.17/h · recommended $85.29/h; seller margin ₩30,000 → ₩8,173; delivery ₩25,000 → ₩18,290 payout; VAT ₩50M sales → ₩3,000,000; salary ₩50M → ₩3,519,810/month; year-end refund ₩974,325; BEP ₩6,923,077/month · 34 customers/day; housing jeonse ₩879,166 · rent ₩1,140,000 · buy ₩1,646,667.</p>
+<p>9. Get the tracker — 2027 Savings, Emergency Fund &amp; Net Worth Tracker</p>
+<p>The same math, with sample data and a 10-page guide, lives in a 9-sheet Excel workbook.</p>
+<p>- English edition — $1.99 (instant download)</p>
+<p>- Gumroad: https://pixelnotestudio.gumroad.com/l/2027wealth - Payhip: https://payhip.com/b/F8pGP - Ko-fi: https://ko-fi.com/s/9aee947701</p>
+<p>- Korean edition — Kmong #967769, ₩12,000 (in approval review): https://kmong.com/gig/967769</p>
+<p>- Korean templates on Naver Smart Store: https://smartstore.naver.com/pixelnotestudio</p>
+<p>The nine sheets: Dashboard · Monthly_Savings · Savings_Goals · Emergency_Fund · Net_Worth · Portfolio · Fixed_Cost_Sim · Money_Checklist · Guide_Setup. 952 formulas, 14 data validations, no macros — works in Excel 2016+, Google Sheets and LibreOffice Calc.</p>
+<p>Also live on Kmong: a 1:1 custom Excel / Notion build service (#943437) — https://kmong.com/gig/943437</p>
+<p>10. Five things to do in January 2027</p>
+<p>1. Write down 10 essentials and calculate the emergency-fund months. If it is under 3, fill 3 first.</p>
+<p>2. List assets and debt, check net worth and debt-to-asset ratio. If it is above 30%, look at the highest-rate debt first.</p>
+<p>3. Assign amount, date and monthly contribution to 3–5 goals, then adjust the numbers on any goal marked "Behind."</p>
+<p>4. Scan 20 fixed costs and cancel the usage 1–3 items. The sample result: $465.50 a month, $5,586 a year.</p>
+<p>5. Set the automatic transfer for the day after payday and put a 30-minute money check on the calendar once a month.</p>
+<p>This is a working reference from PixelNoteStudio. All figures are illustrative examples; returns, taxes and fees depend on the actual product and contract. Not investment, tax or legal advice.</p>
+</body>
+</html>
