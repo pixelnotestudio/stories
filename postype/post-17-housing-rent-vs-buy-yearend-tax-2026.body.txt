@@ -196,7 +196,7 @@ Ko-fi: https://ko-fi.com/s/cef366d96b
 
 나머지: 셀러 마진·프리랜서 실수령, 배달앱 수수료, 부가세·종합소득세, 크리에이터 수수료, 프리랜서 시급·견적 계산기.
 
-계산기는 Product Hunt(https://www.producthunt.com/products/pixelnotestudio-free-calculators)에도 올라와 있고, 소스는 GitHub MIT 라이선스로 공개돼 있습니다(https://github.com/pixelnotestudio/seller-delivery-calculators).
+계산기는 Product Hunt (https://www.producthunt.com/products/pixelnotestudio-free-calculators)에도 올라와 있고, 소스는 GitHub (https://github.com/pixelnotestudio/seller-delivery-calculators) MIT 라이선스로 공개돼 있습니다.
 
 정리 — 오늘 15분이면 끝나는 4단계
 
