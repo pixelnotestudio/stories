@@ -1,5 +1,3 @@
-# I Built a Free Single-File HTML Calculator for Compound Growth, Emergency Funds and Real Value
-
 Save ₩500,000 a month at 4.5% and how long until you hit ₩30,000,000? Most people divide: 30 million ÷ 500 thousand = 60 months. The real answer, with interest and Korean interest income tax (15.4%), is **46 months** — 3 years and 10 months.
 
 Then subtract inflation at 2.5% and the ₩30,530,592 sitting there in month 46 is worth only **₩27,773,274** in today's money. If your real goal is "₩30 million in today's money," it takes **51 months**. Five months of difference, just from which yardstick you pick.
