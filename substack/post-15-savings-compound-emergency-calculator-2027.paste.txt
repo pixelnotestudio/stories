@@ -152,7 +152,7 @@ A few implementation notes in case you want to build something similar.
 
 - Single file, zero dependencies. HTML, CSS and JavaScript live in one index.html (64,452 bytes). No CDN, no fonts, no analytics. It works offline and can be embedded in an iframe or hosted on GitHub Pages for free.
 
-- Korean / English toggle in the same page. A segmented control swaps every static string via data-i18n attributes and dynamic strings branch at render time. A window.i18nMissing list caught any missing key during tests. The title, meta description and lang attribute change too; inputs and results stay the same. One bug this caught: an &amp; leaked into the English offer text as &amp; — fixed to &.
+- Korean / English toggle in the same page. A segmented control swaps every static string via data-i18n attributes and dynamic strings branch at render time. A window.i18nMissing list caught any missing key during tests. The title, meta description and lang attribute change too; inputs and results stay the same. One bug this caught: an HTML entity (&amp;) in the English dictionary rendered literally on the page — fixed to &.
 
 - Numbers that add up. Displayed integers use a rounding chain so that principal + after-tax interest = after-tax balance, and pre-tax interest − tax = after-tax interest, exactly as shown. Small differences on the screen make people distrust the whole calculator.
 
