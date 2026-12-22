@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>post-15 paste</title>
+</head>
+<body>
+<p>₩500,000 a month at 4.5% reaches ₩30,000,000 in 46 months, not 60. The after-tax, inflation-adjusted and emergency-fund math behind a zero-dependency HTML calculator.</p>
+<p># I Built a Free Single-File HTML Calculator for Compound Growth, Emergency Funds and Real Value</p>
+<p>Save ₩500,000 a month at 4.5% and how long until you hit ₩30,000,000? Most people divide: 30 million ÷ 500 thousand = 60 months. The real answer, with interest and Korean interest income tax (15.4%), is 46 months — 3 years and 10 months.</p>
+<p>Then subtract inflation at 2.5% and the ₩30,530,592 sitting there in month 46 is worth only ₩27,773,274 in today's money. If your real goal is "₩30 million in today's money," it takes 51 months. Five months of difference, just from which yardstick you pick.</p>
+<p>That is the calculator I wished existed every time I opened a savings app: enter a starting balance, a monthly amount and a rate, and get months to goal, pre-tax and after-tax interest, inflation-adjusted real value, and an emergency fund target — all in one screen.</p>
+<p>Free calculator #10 (KR / EN): https://pixelnotestudio.github.io/seller-delivery-calculators/savings-calculator/</p>
+<p>- itch.io mirror: https://pixelnotestudio.itch.io/savings-goal-calculator</p>
+<p>- All 10 free calculators: https://pixelnotestudio.github.io/seller-delivery-calculators/</p>
+<p>- Source (MIT, single HTML file): https://github.com/pixelnotestudio/seller-delivery-calculators</p>
+<p>No sign-up, no email, no tracking. Everything runs in the browser tab, offline, with zero dependencies.</p>
+<p>What the calculator takes</p>
+<p>- 0. Interest terms — Input: Annual rate · Default: 4.5% (chips 2%–6%)</p>
+<p>-  — Input: Interest mode · Default: Monthly compounding (or simple interest)</p>
+<p>-  — Input: Interest income tax · Default: 15.4% standard / 9.9% ISA / 0% tax-free</p>
+<p>-  — Input: Inflation · Default: 2.5% (chips 1.5%–4%)</p>
+<p>- 1. Savings plan — Input: Starting balance · Default: ₩5,000,000</p>
+<p>-  — Input: Monthly saving · Default: ₩500,000</p>
+<p>-  — Input: Goal amount · Default: ₩30,000,000</p>
+<p>- Emergency fund — Input: Monthly essentials · Default: ₩2,000,000</p>
+<p>-  — Input: Current emergency fund · Default: ₩2,000,000</p>
+<p>-  — Input: Target months · Default: 3 / 6 / 9 / 12</p>
+<p>It returns two blocks: months to goal with the full interest / tax / real-value breakdown and a yearly chart and table; and emergency fund — target, months covered today, gap and months to fill it.</p>
+<p>The math under the hood</p>
+<p>Monthly deposits are assumed at the end of each month.</p>
+<p>- Monthly compounding: FV(n) = P₀ × (1+i)ⁿ + M × ((1+i)ⁿ − 1) ÷ i, where i = annual rate ÷ 12. If i = 0, FV = P₀ + M × n.</p>
+<p>- Simple interest: FV(n) = P₀ + M × n + P₀ × i × n + M × i × n × (n − 1) ÷ 2</p>
+<p>- Tax: interest = FV − (P₀ + M × n); tax = interest × tax rate; after-tax balance = FV − tax</p>
+<p>- Real value: after-tax balance ÷ (1 + inflation)^(n ÷ 12)</p>
+<p>- Months to goal: the first month n (1 to 1,200) where the after-tax balance reaches the goal. If it is not reached within 100 years, it shows "100+ years".</p>
+<p>- Real goal month: the first n where the after-tax balance reaches goal × (1 + inflation)^(n ÷ 12).</p>
+<p>- Emergency fund: target = monthly essentials × months. Months covered now = current fund ÷ essentials. Fill time uses the same monthly-compounding math as above.</p>
+<p>Default result: 46 months, ₩30,530,592 after tax</p>
+<p>- Months to goal — Value: 46 months (3 yr 10 mo)</p>
+<p>- Principal paid in — Value: ₩28,000,000</p>
+<p>- Pre-tax interest — Value: ₩2,991,244</p>
+<p>- Interest income tax (15.4%) — Value: ₩460,652</p>
+<p>- After-tax interest — Value: ₩2,530,592</p>
+<p>- After-tax balance — Value: ₩30,530,592</p>
+<p>- Over goal — Value: +₩530,592</p>
+<p>- Real value (2.5% inflation) — Value: ₩27,773,274</p>
+<p>- Real value − goal — Value: ₩2,226,726 short</p>
+<p>- Real-goal month — Value: 51 months (4 yr 3 mo)</p>
+<p>The yearly chart and table show where the compounding starts to pull its weight:</p>
+<p>- Year 1 — Principal: ₩11,000,000 · After-tax interest: ₩300,338 · After-tax balance: ₩11,300,338</p>
+<p>- Year 2 — Principal: ₩17,000,000 · After-tax interest: ₩847,663 · After-tax balance: ₩17,847,663</p>
+<p>- Year 3 — Principal: ₩23,000,000 · After-tax interest: ₩1,653,323 · After-tax balance: ₩24,653,323</p>
+<p>- Year 4 — Principal: ₩29,000,000 · After-tax interest: ₩2,729,187 · After-tax balance: ₩31,729,187</p>
+<p>What changes when you change one number</p>
+<p>Every row below was checked against the live calculator.</p>
+<p>- Default (4.5% monthly compounding, 15.4% tax) — Months: 46 · After-tax balance / note: ₩30,530,592</p>
+<p>- Simple interest 4.5% — Months: 46 · After-tax balance / note: ₩30,371,444</p>
+<p>- 0% interest — Months: 50 · After-tax balance / note: ₩30,000,000</p>
+<p>- 0% tax — Months: 45 · After-tax balance / note: ₩30,377,329</p>
+<p>- ISA 9.9% tax — Months: 45 · After-tax balance / note: ₩30,092,473</p>
+<p>- 4% inflation — Months: 46 · After-tax balance / note: real value ₩26,268,832 · real goal 4 yr 7 mo</p>
+<p>- No starting balance — Months: 55 · After-tax balance / note: ₩30,019,547</p>
+<p>- No monthly saving, 3% a year — Months: 775 · After-tax balance / note: 64 yr 7 mo</p>
+<p>- ₩3M/month at 6% to ₩1B — Months: 202 · After-tax balance / note: 16 yr 10 mo · ₩1,000,597,564</p>
+<p>- Simple 8%, ₩1M/month to ₩100M — Months: 72 · After-tax balance / note: 6 yr · ₩100,476,640</p>
+<p>A few things stand out:</p>
+<p>1. Tax and ISA: from 46 months to 45 months. One month sounds small, but the 15.4% rate eats ₩460,652 of the interest in the default case; an ISA at 9.9% (or tax-free 0%) keeps more of the same interest. Over a longer horizon the gap grows.</p>
+<p>2. Simple vs compounding: at the same 4.5%, simple interest ends 46 months at ₩30,371,444 — ₩159,148 less than monthly compounding. The longer the horizon, the wider the gap.</p>
+<p>3. Starting balance: starting from zero at ₩500,000/month takes 55 months instead of 46. The first ₩5,000,000 saves 9 months. A lump sum early is worth more than the same amount spread out later.</p>
+<p>4. Inflation: 46 months to hit the nominal goal, 51 months in real terms at 2.5%, and 4 yr 7 mo at 4%. This is why "save ₩30 million" should be written as "save ₩30 million in today's money".</p>
+<p>5. Edge cases: with 0% monthly saving and 0% rate it shows "100+ years" plus the warning that the balance never grows. Starting balance already above the goal shows "Already reached" at 0 months; a goal of 0 asks you to enter a goal.</p>
+<p>Emergency fund: 6 months is ₩12,000,000</p>
+<p>- Monthly essentials — Value: ₩2,000,000</p>
+<p>- Target (6 months) — Value: ₩12,000,000</p>
+<p>- Current emergency fund — Value: ₩2,000,000</p>
+<p>- Covered now — Value: 1.0 month</p>
+<p>- Gap — Value: ₩10,000,000</p>
+<p>- At ₩500,000/month — Value: 20 months</p>
+<p>Switch the target to 3 / 6 / 9 / 12 months and the target becomes ₩6M / ₩12M / ₩18M / ₩24M on ₩2,000,000 of essentials. When the current fund is above the target, it flips to "Enough" with a ₩0 gap.</p>
+<p>An emergency fund is easier to judge in months than in won. A ₩4,000,000 account looks comfortable until you write down ₩3,200,000 of monthly essentials — that is 1.2 months. Put monthly essentials (rent, utilities, phone, insurance, loan interest, food, subscriptions) into the field and the page tells you how many months you actually have, the gap to six months, and how long your monthly saving takes to close it.</p>
+<p>Building it: one HTML file, two languages, 4,636 checks</p>
+<p>A few implementation notes in case you want to build something similar.</p>
+<p>- Single file, zero dependencies. HTML, CSS and JavaScript live in one index.html (64,452 bytes). No CDN, no fonts, no analytics. It works offline and can be embedded in an iframe or hosted on GitHub Pages for free.</p>
+<p>- Korean / English toggle in the same page. A segmented control swaps every static string via data-i18n attributes and dynamic strings branch at render time. A window.i18nMissing list caught any missing key during tests. The title, meta description and lang attribute change too; inputs and results stay the same. One bug this caught: an &amp;amp; leaked into the English offer text as &amp;amp; — fixed to &amp;.</p>
+<p>- Numbers that add up. Displayed integers use a rounding chain so that principal + after-tax interest = after-tax balance, and pre-tax interest − tax = after-tax interest, exactly as shown. Small differences on the screen make people distrust the whole calculator.</p>
+<p>- Chart and table together. The yearly bar chart plots after-tax balance (principal + after-tax interest) against the goal line, capped at 30 years so a 775-month scenario does not render hundreds of bars; the table below lists every year with principal, after-tax interest and balance.</p>
+<p>- Testing against an independent reference. A Playwright script drives the page and compares every output against a separate Python implementation: 4,636 checks, 0 failures, 0 JS errors — 32 goal scenarios (simple interest, 0% rate, 0% tax, ISA 9.9%, 4% inflation, no monthly saving, goal already reached, 100-year cap, high growth), 16 emergency-fund cases, chips, selects, chart bars, the yearly table, mobile 390 px overflow, and the English mode.</p>
+<p>- Edge handling. Negative or blank inputs clamp to 0; rate and tax clamps keep values sane; "already reached", "100+ years", "Enough" states are explicit instead of blank output.</p>
+<p>The free calculator vs the tracker</p>
+<p>The calculator is free forever and MIT-licensed — open it, change numbers, close the tab. If you want to keep the numbers across months (monthly savings log, 12 goals, emergency fund tracker, net worth with 20 assets and 10 debts, investment drift and rebalancing, deposits &amp; maturity, fixed-cost cut simulator and a 40-point checklist), the same math is automated in the 2027 Savings, Emergency Fund &amp; Net Worth Tracker — a 9-sheet Excel workbook plus a 10-page guide, $1.99:</p>
+<p>- Gumroad: https://pixelnotestudio.gumroad.com/l/2027wealth</p>
+<p>- Payhip: https://payhip.com/b/F8pGP</p>
+<p>- Ko-fi: https://ko-fi.com/s/9aee947701</p>
+<p>And the free calculator lives at https://pixelnotestudio.github.io/seller-delivery-calculators/savings-calculator/ — with nine other free calculators (seller margin, delivery-app fees, VAT &amp; freelancer tax, creator fees, freelance rate, Korean salary take-home, year-end tax refund, break-even, housing costs) at https://pixelnotestudio.github.io/seller-delivery-calculators/.</p>
+<p>Reference estimates only — not financial, tax or legal advice. Rates, taxes and inflation are simple assumptions as of December 2026; actual products differ by preferential rates, tax treatment and fees.</p>
+</body>
+</html>
