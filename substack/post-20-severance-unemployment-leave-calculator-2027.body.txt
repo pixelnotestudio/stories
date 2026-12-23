@@ -18,7 +18,7 @@ Service days — 1,798 (4 yr 11 mo)
 Average-wage window — 2026-11-01 ~ 2027-01-31 (92 days)
 3-month wage total — ₩13,600,000 (₩12,600,000 pay + ₩1,000,000 bonus share)
 Average daily wage — ₩147,826
-**Severance pay (gross)** — **₩21,845,861**
+Severance pay (gross) — ₩21,845,861
 Service years (for tax) — 5 (partial year rounded up)
 Service-year deduction — ₩5,000,000
 Converted salary — ₩40,430,066
@@ -26,7 +26,7 @@ Converted-salary deduction — ₩27,458,040
 Severance tax base — ₩12,972,027
 Severance income tax — ₩324,301
 Local income tax (10%) — ₩32,430
-**Severance take-home** — **₩21,489,130** (effective 1.6%)
+Severance take-home — ₩21,489,130 (effective 1.6%)
 
 The math follows the Korean Labor Standards Act and Income Tax Act:
 
@@ -46,9 +46,9 @@ Base-wage cap — ₩113,500 (Enforcement Decree art. 68)
 Daily cap (cap × 60%) — ₩68,100
 Daily floor (minimum wage × 8 h × 80%) — ₩68,480
 60% of average wage — ₩68,100
-**Daily benefit applied** — **₩68,480 (floor applied)**
+Daily benefit applied — ₩68,480 (floor applied)
 Entitlement days — 210 (under 50, 60 insured months)
-**Total estimate** — **₩14,380,800**
+Total estimate — ₩14,380,800
 Monthly equivalent (30 days) — ₩2,054,400
 
 For 2027 leavers the minimum-wage floor (₩68,480, based on the ₩10,700 minimum wage) sits above the current cap (₩68,100), so the page explains that the floor is paid. The 2027 cap had not been published as of 2026-12-24, so the current decree applies; the proposed revision (minimum wage × 8 h × 1.374 → ₩70,568 cap) is available as a preview checkbox.
@@ -78,7 +78,7 @@ Monthly hours — 209
 Ordinary hourly wage — ₩20,096
 Daily ordinary wage — ₩160,766
 Unused leave days — 8
-**Leave payout (gross)** — **₩1,286,124**
+Leave payout (gross) — ₩1,286,124
 Share counted in average wage (× 3/12) — ₩321,531
 
 How it was checked
@@ -99,7 +99,7 @@ The 12 Free Calculators — all offline, all no sign-up
 9 — Jeonse vs Rent vs Buy, Refinance & Rent Tax Credit (KR) — ₩879,166 · ₩1,140,000 · ₩1,646,667 per month
 10 — Savings, Compound Growth & Emergency Fund (KR/EN) — 46 months · ₩30,530,592 after tax
 11 — Couple & Household Bill Split & Settlement (KR/EN) — income ratio B → A ₩120,000 · 50:50 ₩315,000
-12 — **2027 Severance, Unemployment Benefit & Unused Leave Pay (KR/EN)** — **₩21,845,861 severance · ₩21,489,130 take-home · ₩14,380,800 benefit over 210 days · ₩1,286,124 leave pay**
+12 — 2027 Severance, Unemployment Benefit & Unused Leave Pay (KR/EN) — ₩21,845,861 severance · ₩21,489,130 take-home · ₩14,380,800 benefit over 210 days · ₩1,286,124 leave pay
 
 The landing page is now 12 Free Calculators: https://pixelnotestudio.github.io/seller-delivery-calculators/
 
