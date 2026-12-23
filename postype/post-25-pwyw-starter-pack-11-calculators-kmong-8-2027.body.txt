@@ -5,7 +5,9 @@
 가격은 $0+ (원하는 만큼 내기, Pay What You Want)입니다. 0원으로 받아도 되고, 쓸모 있었다고 느끼면 $1·$2를 얹어도 됩니다. 2026년 12월 23일 Gumroad·Payhip·Ko-fi 세 곳에 올렸습니다.
 
 - Gumroad: https://pixelnotestudio.gumroad.com/l/2027starter
+
 - Payhip: https://payhip.com/b/ynqHG
+
 - Ko-fi: https://ko-fi.com/s/67a7683034
 
 함께 정리한 것도 있습니다. 풀버전 워크북 50% 할인코드 START50, 오늘 오후 추가 승인된 6호·7호를 포함한 크몽 판매중 8건, 계산기 11종을 한 파일로 묶은 GitHub Release v1.0.0입니다.
@@ -25,7 +27,9 @@ Free_Calculators_Index — .html · .pdf(1쪽) · .txt — 계산기 11종 설�
 README_START_HERE — .pdf 3쪽 · .txt — 쓰는 법, 무료 계산기 11종 표, 샘플 시트 설명, START50 코드 안내
 
 - 샘플 엑셀 2종은 기존 1~18호 풀버전의 맛보기 경량판입니다. 표준 수식만 쓰고 매크로는 없습니다.
+
 - 수식 검증: 시나리오 5가지(샘플 · 빈 로그 · 지출 초과 · 목표마진 변경 · 6행 전부 채움)에서 126개 체크 통과, 수식 오류 0건.
+
 - ZIP 파일 크기는 321.6KB입니다.
 
 샘플 엑셀 2종 — 숫자로 보기
@@ -65,6 +69,7 @@ Dining & coffee — 102.9% · Over
 손익분기 ROAS — 2.02
 
 - 플랫폼 프리셋 9종: Gumroad · Etsy · Amazon · eBay · Shopify · WooCommerce · TikTok Shop · Squarespace · Custom
+
 - 재고 3종 합산: 수수료 $6.13 · 이익 $26.36 · blended 33.0%
 
 무료 계산기 11종 — 오프라인에서도 그대로
@@ -94,7 +99,9 @@ Dining & coffee — 102.9% · Over
 11 — 커플·부부 생활비 분담·정산 (KR/EN) · 공동 지출 ₩2,730,000 → 소득비율 B → A ₩120,000 · 50:50 ₩315,000 · 차이 ₩195,000
 
 - 허브(온라인): https://pixelnotestudio.github.io/seller-delivery-calculators/
+
 - itch.io 실행본 11종: https://pixelnotestudio.itch.io
+
 - 소스(MIT): https://github.com/pixelnotestudio/seller-delivery-calculators
 
 계산기는 모두 회원가입·이메일·광고·추적 스크립트가 없습니다. 입력한 숫자는 브라우저 밖으로 나가지 않습니다. 스타터팩에 든 오프라인 HTML은 이 11종을 그대로 복사한 것이라, 온라인과 똑같이 계산됩니다.
@@ -112,12 +119,14 @@ Payhip — 샵 전체(주문 합계 50%) · $1.99 → $0.99
 Ko-fi — 샵 전체 상품 50% · $1.99 → $1.00
 
 - $1.99 트래커 9종: 커플·부부 가계부, 저축·비상금·자산배분, 프리랜서 클라이언트 팩, 구독 해지·월간 예산, 셀러·프리랜서 퀵스타트, 세무·공제 퀵체크, 콘텐츠 캘린더·소셜 ROI, 이직·오퍼 비교, 전월세·주담대·주거비.
+
 - Gumroad의 $0.99 런칭 특가 상품(2027margin)과 이미 $2.99로 내려간 3종은 START50 대상에서 빠집니다. 그 상품들은 이미 할인가입니다.
+
 - 스타터팩 영수증·구매자 메시지·README_START_HERE.pdf에도 START50 안내가 들어 있습니다.
 
 크몽 판매중 8건 — 6호 습관 트래커·7호 회의록 대시보드 추가 승인
 
-2026년 12월 23일 하루에만 크몽에서 1~5호(오전)와 6~7호(오후 4시 42~47분)가 잇달아 승인됐습니다. 지금 크몽에서 결제할 수 있는 국문 상품은 8건이고, 1~7호는 모두 5,000원~입니다.
+2026년 12월 23일 하루에만 크몽에서 1-5호(오전)와 6-7호(오후 4시 42-47분)가 잇달아 승인됐습니다. 지금 크몽에서 결제할 수 있는 국문 상품은 8건이고, 1-7호는 모두 5,000원부터입니다.
 
 호 — 상품 · 시작가 · 바로 구매
 
@@ -140,19 +149,27 @@ Ko-fi — 샵 전체 상품 50% · $1.99 → $1.00
 ### 6호 — 2027 습관 루틴 트래커 (5,000원 / 11,000원 / 19,000원)
 
 - 엑셀 16시트: 사용안내 · 연간 대시보드 · 1~12월(31일 × 습관 12행) · 주간 루틴 · 작성 예시
+
 - 드롭다운은 `O(실천) / X(못 함) / 휴식(Rest)` 세 가지. 휴식은 최장 연속을 끊지 않습니다
+
 - 습관 이름과 월 목표일수는 연간 대시보드에서 한 번만 적으면 12개 시트에 자동 반영
+
 - 작성 예시: 8개 습관 · 1월 188일 · 평균 달성률 88.0% · 최고 연속 30일
+
 - 인쇄용 PDF 16쪽(A4): DELUXE 11,000원. US Letter + 습관 맞춤 세팅: PREMIUM 19,000원
 
 ### 7호 — 2027 업무 프로젝트 회의록 대시보드 (5,000원 / 11,000원 / 19,000원)
 
 - 엑셀 8시트: 사용안내 · 대시보드 · 프로젝트 마스터(20개) · 주간 업무 플래너(20개) · 회의록(20건) · 액션아이템(40개) · KPI·OKR(16개) · 설정
+
 - 기준일 한 칸만 바꾸면 D-Day · 지연/임박/이번 주/여유/완료 판정 · 이번 주 마감이 다시 계산됩니다
+
 - 검증 샘플: 프로젝트 8 / 진행 중 5 / 완료 1 / 지연 1 · 평균 진행률 48.75% · 이번 주 마감 1 · OKR 평균 69.4%
+
 - 인쇄용 PDF 16쪽(A4): DELUXE 11,000원. US Letter + 프로젝트 맞춤 세팅: PREMIUM 19,000원
 
 - 두 상품 모두 결제 즉시 첨부파일(엑셀·ZIP)로 받습니다. 상세 설명의 첫 줄도 질문형 훅으로 바꾸고, "받으시는 방법"에 즉시 다운로드 안내와 문의 유도를 넣었습니다.
+
 - 19호 「2027 커플 부부 공동 가계부 생활비 정산」(#971898, 12,000원)을 포함한 11건은 아직 승인 대기 중입니다. 승인 전 상품은 결제 버튼이 열리지 않습니다.
 
 GitHub Release v1.0.0 — 계산기 11종 단일 ZIP (MIT)
@@ -160,15 +177,21 @@ GitHub Release v1.0.0 — 계산기 11종 단일 ZIP (MIT)
 계산기 11종과 랜딩·README·MIT 라이선스를 한 번에 받을 수 있는 릴리즈도 냈습니다.
 
 - 릴리즈: https://github.com/pixelnotestudio/seller-delivery-calculators/releases/tag/v1.0.0
+
 - 첨부 ZIP: `pixelnotestudio-11-free-calculators-v1.0.0.zip` (185,250 B · 14파일 — 랜딩 + 계산기 11종 + README + LICENSE)
+
 - 태그: `v1.0.0` · 라이선스: MIT
 
 정리 — 오늘 바로 받는 방법
 
 1. $0+ 스타터팩: https://pixelnotestudio.gumroad.com/l/2027starter · https://payhip.com/b/ynqHG · https://ko-fi.com/s/67a7683034
+
 2. 풀버전 50% 할인: 결제창에 `START50` 입력 → $1.99 트래커가 $0.99
+
 3. 크몽 국문 8건 (5,000원~): https://pixelnotestudio.github.io/seller-delivery-calculators/#kmong
+
 4. 무료 계산기 11종 허브: https://pixelnotestudio.github.io/seller-delivery-calculators/
+
 5. GitHub Release v1.0.0: https://github.com/pixelnotestudio/seller-delivery-calculators/releases/tag/v1.0.0
 
 계산기와 스타터팩의 숫자는 모두 예시 기본값입니다. 실제 수수료·세금·정산 금액은 계약 조건과 세법에 따라 달라지며, 세무·법률 자문이 아닙니다.
