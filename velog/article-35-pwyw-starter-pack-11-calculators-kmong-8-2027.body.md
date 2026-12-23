@@ -2,7 +2,7 @@
 
 무료 계산기 11종을 만들면서 가장 많이 들었던 말입니다. 그래서 이번에는 계산기 11종을 전부 **오프라인 단일 HTML 파일**로 담고, 예산·마진 맛보기 엑셀 2종과 시작 가이드를 묶은 **2027 백오피스·머니 스타터팩**을 만들었습니다.
 
-가격은 **0달러부터 (원하는 만큼 내기, Pay What You Want)**입니다. 0원으로 받아도 되고, 쓸모 있었다고 느끼면 1~2달러를 얹어도 됩니다. 2026년 12월 23일 Gumroad·Payhip·Ko-fi 세 곳에 올렸습니다.
+가격은 **0달러부터, 원하는 만큼 내기** (Pay What You Want)입니다. 0원으로 받아도 되고, 쓸모 있었다고 느끼면 1~2달러를 얹어도 됩니다. 2026년 12월 23일 Gumroad·Payhip·Ko-fi 세 곳에 올렸습니다.
 
 - Gumroad: https://pixelnotestudio.gumroad.com/l/2027starter
 - Payhip: https://payhip.com/b/ynqHG
