@@ -33,14 +33,23 @@ The ten free calculators at a glance
 Open each calculator from the landing page or its own URL:
 
 1. Creator Fee & Profit — https://pixelnotestudio.github.io/seller-delivery-calculators/creator-fee-calculator/ · itch: https://pixelnotestudio.itch.io/creator-fee-profit-calculator
+
 2. Freelance Hourly Rate & Project Quote — https://pixelnotestudio.github.io/seller-delivery-calculators/freelance-rate-calculator/ · itch: https://pixelnotestudio.itch.io/freelance-rate-calculator
+
 3. Seller Margin & Freelancer Take-Home — https://pixelnotestudio.github.io/seller-delivery-calculators/seller-margin-calculator/ · itch: https://pixelnotestudio.itch.io/seller-margin-freelancer-calculator
+
 4. Delivery App Fee & Owner Take-Home — https://pixelnotestudio.github.io/seller-delivery-calculators/delivery-fee-calculator/ · itch: https://pixelnotestudio.itch.io/delivery-app-fee-calculator
+
 5. VAT & Freelancer Income Tax — https://pixelnotestudio.github.io/seller-delivery-calculators/tax-calculator/ · itch: https://pixelnotestudio.itch.io/tax-vat-freelancer-calculator
+
 6. 2027 Salary Take-Home — https://pixelnotestudio.github.io/seller-delivery-calculators/salary-calculator/ · itch: https://pixelnotestudio.itch.io/salary-take-home-calculator
+
 7. 2026 Year-End Tax Refund & Card Golden Ratio — https://pixelnotestudio.github.io/seller-delivery-calculators/yearend-tax-calculator/ · itch: https://pixelnotestudio.itch.io/yearend-tax-refund-calculator
+
 8. Fixed-Cost & Break-Even (BEP) Sales — https://pixelnotestudio.github.io/seller-delivery-calculators/bep-calculator/ · itch: https://pixelnotestudio.itch.io/bep-calculator
+
 9. Jeonse vs Rent vs Buy & Mortgage Refinance — https://pixelnotestudio.github.io/seller-delivery-calculators/housing-calculator/ · itch: https://pixelnotestudio.itch.io/housing-mortgage-tax-calculator
+
 10. 2027 Savings, Compound & Emergency Fund — https://pixelnotestudio.github.io/seller-delivery-calculators/savings-calculator/ · itch: https://pixelnotestudio.itch.io/savings-goal-calculator
 
 A note on language. Calculators 1 and 2 are in English. Calculator 10 has a KR / EN toggle. The rest have a Korean interface, because the rules behind them are Korean — Naver Smart Store and Coupang fees, Korean VAT, the 2027 insurance rates, the year-end settlement, the rent tax credit — and the amounts are in won. The landing page describes each one in English so you can tell at a glance which one you need.
@@ -92,13 +101,21 @@ A calculator answers one question and leaves no record. When the number needs to
 Direct links:
 
 1. Couple & Household Budget — https://pixelnotestudio.gumroad.com/l/2027couple · https://payhip.com/b/G8kN5 · https://ko-fi.com/s/74dbe1ba3b
+
 2. Savings, Emergency Fund & Net Worth — https://pixelnotestudio.gumroad.com/l/2027wealth · https://payhip.com/b/F8pGP · https://ko-fi.com/s/9aee947701
+
 3. Client Pack — https://pixelnotestudio.gumroad.com/l/2027clientpack · https://payhip.com/b/tFabY · https://ko-fi.com/s/5041af9413
+
 4. Subscription Cancel & Monthly Budget — https://pixelnotestudio.gumroad.com/l/2027sub · https://payhip.com/b/dMr1x · https://ko-fi.com/s/addbb57e77
+
 5. Seller & Freelancer Quick-Start Sheet — https://pixelnotestudio.gumroad.com/l/2027quickstart · https://payhip.com/b/wHqU1 · https://ko-fi.com/s/32602e215d
+
 6. Tax Prep Quick-Check Bundle — https://pixelnotestudio.gumroad.com/l/2027taxquick · https://payhip.com/b/ROcpl · https://ko-fi.com/s/3b31b978df
+
 7. Creator Content Calendar & Social ROI — https://pixelnotestudio.gumroad.com/l/2027content · https://payhip.com/b/8FqBG · https://ko-fi.com/s/d72f0173a9
+
 8. Job Search, Offer Comparison & Salary Negotiation — https://pixelnotestudio.gumroad.com/l/2027jobsearch · https://payhip.com/b/SWrph · https://ko-fi.com/s/73f79ce355
+
 9. Rent vs Buy, Housing Cost & Mortgage — https://pixelnotestudio.gumroad.com/l/2027housing · https://payhip.com/b/H06Uz · https://ko-fi.com/s/cef366d96b
 
 A few sample numbers from the default data, so you can see the scale of what they hold:
