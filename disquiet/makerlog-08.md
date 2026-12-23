@@ -9,10 +9,10 @@
 스타터팩 구성은 이렇습니다. ZIP 321.6KB, 18파일입니다.
 
 - 무료 계산기 11종 오프라인 HTML — 외부 CSS·JS가 없는 단일 파일, 합계 약 626KB. 인터넷이 끊겨도 열립니다
-- Free_Calculators_Index.html·.pdf·.txt — 계산기 11종 설명과 온라인·오프라인 링크
-- 2027_Monthly_Budget_Sample.xlsx — 지출 카테고리 8개, 거래 로그 30행, KPI 타일 8개. 샘플은 월 수입 3,610달러 · 지출 2,160.02달러 · 남은 돈 1,449.98달러 · 저축률 40.2% · 예산 사용 78.5%(Dining & coffee 102.9% Over)
-- 2027_Seller_Margin_Mini_Calculator.xlsx — 제품 6행, 플랫폼 프리셋 9종(Gumroad·Etsy·Amazon·eBay·Shopify·WooCommerce·TikTok Shop·Squarespace·Custom). 샘플 코튼 티(Shopify 34.99달러)는 수수료 1.31달러 · 이익 8.28달러 · 마진 23.7% · 손익분기 판매가 17.20달러 · 손익분기 ROAS 2.02이고, 재고 3종 합산은 수수료 6.13달러 · 이익 26.36달러 · blended 33.0%입니다
-- README_START_HERE.pdf(3쪽)·.txt — 쓰는 법, 무료 계산기 11종 표, 풀버전 18종 라인업, START50 코드 안내
+- `Free_Calculators_Index.html`·`.pdf`·`.txt` — 계산기 11종 설명과 온라인·오프라인 링크
+- `2027_Monthly_Budget_Sample.xlsx` — 지출 카테고리 8개, 거래 로그 30행, KPI 타일 8개. 샘플은 월 수입 3,610달러 · 지출 2,160.02달러 · 남은 돈 1,449.98달러 · 저축률 40.2% · 예산 사용 78.5%(Dining & coffee 102.9% Over)
+- `2027_Seller_Margin_Mini_Calculator.xlsx` — 제품 6행, 플랫폼 프리셋 9종(Gumroad·Etsy·Amazon·eBay·Shopify·WooCommerce·TikTok Shop·Squarespace·Custom). 샘플 코튼 티(Shopify 34.99달러)는 수수료 1.31달러 · 이익 8.28달러 · 마진 23.7% · 손익분기 판매가 17.20달러 · 손익분기 ROAS 2.02이고, 재고 3종 합산은 수수료 6.13달러 · 이익 26.36달러 · blended 33.0%입니다
+- `README_START_HERE.pdf`(3쪽)·`.txt` — 쓰는 법, 무료 계산기 11종 표, 풀버전 18종 라인업, START50 코드 안내
 
 샘플 엑셀 2종은 기존 1~18호 풀버전의 맛보기 경량판이고, 표준 수식만 씁니다. 시나리오 5가지(샘플·빈 로그·지출 초과·목표마진 변경·6행 전부 채움) 검증에서 126개 체크를 통과했고 수식 오류는 0건이었습니다.
 
